@@ -7,6 +7,8 @@ Catch as many fish as you can before the 60-second timer runs out!
 ![Pygame](https://img.shields.io/badge/Pygame-3776AB?style=flat&logo=python&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Playable-brightgreen?style=flat)
 
+![Preview](preview.jpg)
+
 ## ✨ Features
 
 - Intro screen
