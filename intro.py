@@ -1,6 +1,6 @@
 import pygame
 from pygame.locals import QUIT, MOUSEBUTTONDOWN as MBD, KEYDOWN, K_SPACE, K_ESCAPE
-from meta import Game, ImageMgr
+from game import Game, ImageMgr
 
 class Intro:
     def __init__(self, screen, last_score=None, high_score=0):
